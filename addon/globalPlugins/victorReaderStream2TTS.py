@@ -9,6 +9,7 @@ VOICES = {
     "heather": ("Heather", os.path.join(ADDON_DIR, "samples", "heather.mp3")),
     "ryan": ("Ryan", os.path.join(ADDON_DIR, "samples", "ryan.mp3")),
     "sharon": ("Sharon", os.path.join(ADDON_DIR, "samples", "sharon.mp3")),
+    "demo": ("Stream 2 demonstration voice", os.path.join(ADDON_DIR, "samples", "stream2-demo.mp3")),
 }
 _alias = "victorReaderStream2TTS"
 
@@ -35,6 +36,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
     @script(description="Play Sharon sample", gesture="kb:NVDA+alt+n")
     def script_sharon(self, gesture):
         _play("sharon")
+
+    @script(description="Play Stream 2 demonstration voice sample", gesture="kb:NVDA+alt+d")
+    def script_demo(self, gesture):
+        _play("demo")
 
     @script(description="Stop sample", gesture="kb:NVDA+alt+0")
     def script_stop(self, gesture):
