@@ -1,6 +1,6 @@
 # Victor Reader Stream 2 TTS
 
-Version 0.3.0, by Johnathon Wilcox.
+Version 0.4.0, by Johnathon Wilcox.
 
 Prototype NVDA add-on inspired by the second-generation Victor Reader Stream,
 which arrived loaded with Heather and Ryan voices. Only the device voice
@@ -12,6 +12,7 @@ itself will be included, not reviewers.
 - **NVDA+Alt+Y** — Ryan
 - **NVDA+Alt+N** — Sharon
 - **NVDA+Alt+D** — Stream 2 demonstration voice (name not confirmed in video)
+- **NVDA+Alt+W** — Stream 2 welcome voice
 - **NVDA+Alt+0** — stop
 
 Sharon sample added from Johnathon's video; Heather and Ryan samples pending. This is not a full synthesizer yet.
@@ -22,4 +23,4 @@ separate, device voice only even if some words are missing.
 
 Built with Muse from Meta (Angie), working with Johnathon Wilcox.
 GitHub collaboration has been requested; GitHub Copilot had not been used
-to build this add-on as of version 0.3.0.
+to build this add-on as of version 0.4.0.
